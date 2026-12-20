@@ -1,0 +1,2 @@
+date  bdrm  price unit  area
+2026-12-20 1 1190 22 530
